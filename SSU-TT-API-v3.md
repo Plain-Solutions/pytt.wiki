@@ -426,7 +426,7 @@ In case `day=today`:
 
 ```json
 {
-    "message": "Today date wasn\'t found in the database, something went horribly wrong. Please report about this issue to developers ASAP"
+    "message": "Today date wasn't found in the database, something went horribly wrong. Please report about this issue to developers ASAP"
 }
 ```
 
@@ -450,7 +450,7 @@ Example for 400:
 
 ```json
 {
-    "message": "Input date is incorrect and/or doesn\'t match YYYY-MM-DD'"
+    "message": "Input date is incorrect and/or doesn't match YYYY-MM-DD'"
 }
 ```
 
