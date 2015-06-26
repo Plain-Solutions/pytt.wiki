@@ -14,7 +14,7 @@ Install Pytt requirements
 
 Configure DB
 ============
-* Set `binlog_format = MIXED` in `/etc/mysqld/my.cnf`
+* Set `binlog_format = MIXED` in `/etc/mysql/my.cnf`
 * restart `mysqld`
 * `mysql -u root -pROOT_PASS < conf/db_adjustments/create_tt_database_and_user.sql`
 
